@@ -38,7 +38,7 @@ dependencies {
 
     implementation "net.openhft:zero-allocation-hashing:${zeroAllocHashingVersion}"
     // UUID v7
-    implementation 'com.fasterxml.uuid:java-uuid-generator:5.2.0'
+    implementation 'com.fasterxml.uuid:java-uuid-generator:5.2.1'
 
     // Blake3
     implementation 'commons-codec:commons-codec:1.23.0'
@@ -48,7 +48,7 @@ dependencies {
 
     // OpenAPI/Swagger annotations only (e.g. @Schema on DTOs). The full springdoc
     // starter (Spring MVC + Swagger UI) belongs in the web app modules, not in this leaf.
-    implementation 'io.swagger.core.v3:swagger-annotations-jakarta:2.2.55'
+    implementation 'io.swagger.core.v3:swagger-annotations-jakarta:2.2.56'
 
     implementation 'org.springframework.boot:spring-boot-starter'
     implementation 'org.springframework.boot:spring-boot-starter-validation'
